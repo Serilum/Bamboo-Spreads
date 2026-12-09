@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "bamboospreads",
+  "version": "3.0",
+
+  "name": "Bamboo Spreads",
+  "description": "Bamboo has a chance to create a new chute/sapling on a nearby block when growing.",
+  "authors": [ "Serilum" ],
+  "contact": {
+    "homepage": "https://serilum.com/mod/bamboo-spreads",
+    "sources": "https://github.com/Serilum/Bamboo-Spreads",
+    "issues": "https://github.com/Serilum/.issue-tracker/labels/Mod:%20Bamboo%20Spreads"
+  },
+
+  "license": "All Rights Reserved",
+  "icon": "icon.png",
+
+  "environment": "*",
+  "entrypoints": { "main": [ "com.serilum.bamboospreads.ModFabric" ], "modmenu": [ "com.serilum.bamboospreads.fabric.config.IntegrateModMenu" ] },
+  "mixins": [
+    "bamboospreads.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "collective": ">=8.90"
+  },
+
+  "custom": {
+    "modmenu": {
+      "links": {
+        "❤ Patreon" : "https://link.serilum.com/patreon"
+      }
+    }
+  },
+
+  "contributors": [
+	  " ",
+	  "Thank you very much to my Membership sponsors for supporting the development of this mod!",
+	  " ",
+	  "If you would like to contribute too, check out https://serilum.com/donate",
+	  " ",
+	  "Membership sponsors:",
+	  " aternosorg",
+	  " Cherriesaurus",
+	  " Linda Jansen",
+	  " MWS",
+	  " Tyler Behl"
+  ]
+}
