@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="*"
+license="All Rights Reserved"
+issueTrackerURL="https://github.com/Serilum/.issue-tracker/labels/Mod:%20Bamboo%20Spreads"
+logoFile="icon.png"
+
+[[mods]]
+modId="bamboospreads"
+version="3.0"
+displayName="Bamboo Spreads"
+displayURL="https://serilum.com/mod/bamboo-spreads"
+authors="Serilum"
+description='''Bamboo has a chance to create a new chute/sapling on a nearby block when growing.
+'''
+credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
+
+aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+
+If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
+'''
+
+[[dependencies.bamboospreads]]
+    modId="collective"
+    type="required"
+    versionRange="[8.90,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.bamboospreads]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21,1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[mixins]]
+    config = "bamboospreads.mixins.json"
